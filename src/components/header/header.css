@@ -1,0 +1,84 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 28px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+    color: #f8fafc;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.25);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header__brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0b6562, #023829);
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 20px rgba(17, 215, 185, 0.35);
+}
+
+.header__title {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.header__subtitle {
+    margin: 2px 0 0;
+    font-size: 0.8rem;
+    color: #cbd5e1;
+}
+
+.header__nav {
+    display: flex;
+    gap: 10px;
+}
+
+.header__link {
+    position: relative;
+    padding: 10px 14px;
+    border-radius: 999px;
+    text-decoration: none;
+    color: #e2e8f0;
+    transition: all 0.25s ease;
+    font-weight: 600;
+}
+
+.header__link:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+.header__link--active {
+    background: rgba(40, 136, 106, 0.18);
+    color: #ffedd5;
+    box-shadow: inset 0 0 0 1px rgba(14, 22, 127, 0.25);
+}
+
+@media (max-width: 640px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px 20px;
+    }
+
+    .header__nav {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
