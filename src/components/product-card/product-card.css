@@ -1,0 +1,20 @@
+.product-card {
+    position: relative;
+}
+
+.product-card__favorite {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.product-card__favorite:disabled {
+    cursor: default;
+    opacity: 0.6;
+}

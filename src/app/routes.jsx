@@ -1,11 +1,12 @@
 import { createBrowserRouter } from 'react-router-dom'
 import { Home } from '../pages/home'
 import { Orders } from '../pages/orders'
-import { Auth } from '../pages/auth'
+import { Login } from '../pages/login'
 import { Cart } from '../pages/cart'
 import { Favorites } from '../pages/favorites'
 import { Layout } from './layout'
 import { Product } from '../pages/product'
+import { Register } from '../pages/register'
 
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 
@@ -28,8 +29,12 @@ export const routes = createBrowserRouter([
         element: <Orders />,
       },
       {
-        path: '/auth',
-        element: <Auth />,
+        path: '/login',
+        element: <Login />,
+      },
+      {
+        path: '/register',
+        element: <Register />,
       },
       {
         path: '/cart',

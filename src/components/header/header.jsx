@@ -6,7 +6,8 @@ const navItems = [
     { to: '/orders', label: 'Заказы' },
     { to: '/favorites', label: 'Избранное' },
     { to: '/cart', label: 'Корзина' },
-    { to: '/auth', label: 'Авторизация' },
+    { to: '/login', label: 'Авторизация' },
+    { to: '/register', label: 'Регистрация' }
 ]
 
 export const Header = () => {
