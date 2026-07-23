@@ -63,6 +63,25 @@
     color: #fff;
 }
 
+.header__logout {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 14px;
+    border: none;
+    background: transparent;
+    color: #e2e8f0;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.header__logout:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
 .header__link--active {
     background: rgba(40, 136, 106, 0.18);
     color: #ffedd5;

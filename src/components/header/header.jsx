@@ -1,16 +1,29 @@
-import { NavLink } from 'react-router-dom'
+import { NavLink, useNavigate } from 'react-router-dom'
+import { useAuth } from '../../hooks/use-auth'
 import './header.css'
 
-const navItems = [
-    { to: '/', label: 'Главная' },
-    { to: '/orders', label: 'Заказы' },
-    { to: '/favorites', label: 'Избранное' },
-    { to: '/cart', label: 'Корзина' },
-    { to: '/login', label: 'Авторизация' },
-    { to: '/register', label: 'Регистрация' }
-]
-
 export const Header = () => {
+    const { isAuth, clear } = useAuth()
+    const navigate = useNavigate()
+
+    const navItems = [
+        { to: '/', label: 'Главная' },
+        { to: '/orders', label: 'Заказы' },
+        { to: '/favorites', label: 'Избранное' },
+        { to: '/cart', label: 'Корзина' },
+    ]
+
+    if (!isAuth) {
+        navItems.push({ to: '/login', label: 'Авторизация' })
+        navItems.push({ to: '/register', label: 'Регистрация' })
+    }
+
+    const handleLogout = () => {
+        clear()
+        localStorage.removeItem('token')
+        navigate('/register')
+    }
+
     return (
         <header className="header">
             <div className="header__brand">
@@ -33,6 +46,11 @@ export const Header = () => {
                         {item.label}
                     </NavLink>
                 ))}
+                {isAuth && (
+                    <button type="button" className="header__link header__logout" onClick={handleLogout}>
+                        Выйти
+                    </button>
+                )}
             </nav>
         </header>
     )
