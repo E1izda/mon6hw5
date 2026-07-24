@@ -1,0 +1,49 @@
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 420px;
+    margin-top: 24px;
+    padding: 20px;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+}
+
+.checkout-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.checkout-form__field input,
+.checkout-form__field textarea {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.checkout-form__input--error {
+    border-color: #e53935;
+}
+
+.checkout-form__error {
+    color: #e53935;
+    font-size: 13px;
+    margin: 0;
+}
+
+.checkout-form button {
+    align-self: flex-start;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #2f6feb;
+    color: #fff;
+    cursor: pointer;
+}
+
+.checkout-form button:disabled {
+    background: #a9a9a9;
+    cursor: not-allowed;
+}

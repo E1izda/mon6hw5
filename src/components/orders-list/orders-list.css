@@ -1,0 +1,44 @@
+.orders-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.orders-list__order {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.orders-list__header {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.orders-list__status {
+    color: #2563eb;
+}
+
+.orders-list__items {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0;
+    color: #444;
+}
+
+.orders-list__total {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.orders-list__address,
+.orders-list__comment {
+    color: #666;
+    font-size: 14px;
+    margin: 4px 0 0;
+}

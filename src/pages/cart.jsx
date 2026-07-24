@@ -1,4 +1,5 @@
 import { useCartStore, useRemoveFromCart } from '../store/cart-store'
+import { CheckoutForm } from '../components/checkout-form/checkout-form'
 
 export const Cart = () => {
     const { data, isLoading, isError } = useCartStore()
@@ -59,6 +60,8 @@ export const Cart = () => {
                     })}
                 </ul>
             )}
+
+            <CheckoutForm products={products} />
         </>
     )
 }

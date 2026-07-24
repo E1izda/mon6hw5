@@ -1,6 +1,18 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { $authApi } from '../api/axios'
 
+export const extractCartProducts = (data) => {
+    return Array.isArray(data?.data?.products)
+        ? data.data.products
+        : Array.isArray(data?.data?.items)
+            ? data.data.items
+            : Array.isArray(data?.data)
+                ? data.data
+                : Array.isArray(data)
+                    ? data
+                    : []
+}
+
 export const useCartStore = () => {
     const cartQuery = useQuery({
         queryKey: ['cart'],
@@ -51,7 +63,6 @@ export const useRemoveFromCart = () => {
             return resp.data
         },
         onSuccess: () => {
-            // Инвалидируем кэш корзины, чтобы список автоматически обновился
             queryClient.invalidateQueries({ queryKey: ['cart'] })
         },
         onError: (error) => {
